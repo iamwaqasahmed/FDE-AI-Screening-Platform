@@ -1,11 +1,12 @@
 __pycache__/
 *.py[cod]
 .venv/
+.env
+runtime/
 
-# Facilitator answer key. The practice kickoff pack under data/rel-m01-l01 is tracked.
-problem_simulation/build/
+# Week 01 - Week 06 data is generated from its seed: cd "Week 01 - Week 06/problem_simulation" && python -m simulation
+Week 01 - Week 06/data/*
+!Week 01 - Week 06/data/README.md
 
-# Lesson attempts that are created by prepare_work.py and are not the published starter.
-Module 01/Lesson 01/Student_Copy/work/
-Module 01/Lesson 02/Student_Copy/work/
-Module 01/Lesson 03/Student_Copy/work/
+# Team work and reference runs for Week 01 - Week 06 modules
+Week 01 - Week 06/work/

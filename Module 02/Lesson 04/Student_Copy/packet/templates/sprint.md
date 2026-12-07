@@ -1,5 +1,0 @@
-# Sprint
-
-## First
-
-## Later

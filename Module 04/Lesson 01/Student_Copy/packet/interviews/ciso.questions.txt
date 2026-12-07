@@ -1,3 +1,0 @@
-How does a security review happen?
-What checklist does the security office use at go-live?
-What is in the integration engine log since the change?

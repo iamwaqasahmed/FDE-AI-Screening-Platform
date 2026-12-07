@@ -1,2 +1,0 @@
-How should we handle patient data?
-Is the data request for the full history approved, or is it only a sample?

@@ -1,87 +1,99 @@
-# Version 02 — Four modules
+# Forward deployed engineering
 
-The FDE case in this folder is one engagement. Participants design, build, deploy, and harden an AI assistant for a fictional Saudi health cluster. They do it in four modules and twenty lessons, at their own pace. The topic list is the [FDE Program Syllabus](<FDE Program Syllabus.md>). This folder is the base those lessons are written from: the case, the system, the simulated world, and the course design. A release id such as `rel-m03-l01` is the pack name the checks use. It is not a timetable.
+This repository is a guided case. The client is Hartland Regional Health Authority, a fictional regional health service that reports to a Ministry of Health. The service in the files is diabetic eye screening. Nothing here is a real patient's record, and nothing here is a protocol for care.
 
-Nothing here is a real patient's record, a real facility, or a protocol for care. Laws that appear in the case are fictional analogues. A mapping for facilitators sits in [problem_simulation/README.md](problem_simulation/README.md).
+A forward deployed engineer sits with that customer, turns a vague request into a small system the customer can run, and stops when the person who must sign has not signed.
 
-Participants working alone should open [learning/README.md](learning/README.md) once, then start at [Module 1 Lesson 1](<Module 01/Lesson 01/Student_Copy/README.md>). That guide says how a lesson is shaped. It does not replace the chapters. Leave [instructional/](instructional/README.md) closed while you do a lesson. It is an author record, in the same sense as `course_design/`.
-
-## Who may open what
-
-| Path | Who | What it is |
-|---|---|---|
-| [FDE Program Syllabus](<FDE Program Syllabus.md>) | Everyone | The accepted program |
-| [case](case/README.md) | Participants and facilitators | The client, the ask, the constraints, and the words |
-| [problem_simulation](problem_simulation/README.md) | Facilitators | The hidden world, the reference system, the data, the services, and the gold |
-| [course_design](course_design/README.md) | Facilitators | The module maps, roles, assessment, and the course environment |
-| [learning](learning/README.md) | Participants | How to move through the four modules alone |
-| [instructional](instructional/README.md) | Authors | The curriculum map and the edit record. Participants leave this closed |
-
-Module 1, Lesson 1 is the [student copy](<Module 01/Lesson 01/Student_Copy/README.md>). Later lessons use the case and the packs under `data/`. Participants work from `case/`, from the lesson folders under `Module 01` through `Module 04`, and from the packs in `data/rel-m01-l01` through `data/rel-m04-l05`. They leave `course_design/`, `instructional/`, `problem_simulation/design`, and `problem_simulation/build` closed. Opening the design skips the discovery the course is built to teach.
+| Shared note | What it gives you |
+|---|---|
+| [Who it is for](target_audience.md) | Which track to take, and what you leave able to do |
+| [FDE.md](FDE.md) | The practice both tracks train |
+| [Health language](health_language.md) | The words, before you open a data file |
 
 ## Read in this order
 
-Participants:
+| | Read | You then know |
+|---|---|---|
+| 1 | This page | The two tracks, the folders, and what stays closed |
+| 2 | [Who it is for](target_audience.md) | Which track is yours |
+| 3 | [FDE.md](FDE.md) | The practice |
+| 4 | [Health language](health_language.md) | The vocabulary |
+| 5 | Your track guide, linked below | The modules or weeks, and the commands |
 
-1. This page.
-2. [The course guide](learning/README.md). It is the module list. Finish one lesson before you open the next.
-3. [Module 1 Lesson 1 student copy](<Module 01/Lesson 01/Student_Copy/README.md>). Read [00 — Background](<Module 01/Lesson 01/Student_Copy/00-background.md>) first, then the chapters in order. That folder is release `rel-m01-l01`. It has the client, the words, and the files for the morning session of lesson 1. The full [case](case/README.md) and [word list](case/access_language.md) are there when a later release uses a word this folder does not define.
+## Two tracks, one client
 
-The finish chapter of each release names the next folder. Do not skip ahead of that chapter.
+Both tracks are for one person. You do every note, from the first ask to the handoff. A job title in a note is a hat you put on for that note. You are the software engineer, the data scientist, the architect, the product manager, and the consultant, one after another.
 
-Facilitators, after the case:
+Week 00 is a four-day introduction. The world is small. You read the reference, run a checker, and explain the result.
 
-1. [Simulation index](problem_simulation/README.md).
-2. The design notes in order, `01` through `12`, then [traceability](problem_simulation/design/traceability/README.md).
-3. [Course design](course_design/README.md), then the module day maps.
+Weeks 1 to 6 are for someone who already puts services in production. You work through a deeper copy of the same screening service. A new drop arrives each week and changes something you have already used.
 
-## The four parts
+You can start at Week 1 without finishing Week 00. Week 00 is the shorter way to learn the client and the practice.
 
-```mermaid
-flowchart LR
-  syllabus[Syllabus four modules]
-  caseBrief[Case]
-  world[Problem simulation]
-  course[Course design]
-  lessons[Lesson content]
-  syllabus --> caseBrief
-  caseBrief --> world
-  world --> course
-  course --> lessons
-```
+| | Week 00 — Self Paced | Week 01 — Week 06 |
+|---|---|---|
+| Time | About four days. Each module is about half a day. | Six weeks |
+| Who | One person, end to end | One person, end to end, wearing a different hat on each note |
+| The request | An AI Screening Platform | An AI triage pilot, wanted live |
+| The world | One extract, one corpus, one vendor score file | Nineteen systems, 1,927 documents, and a drop each week |
+| Your job | Find the problem, follow a small agent to a handoff, and keep the pilot stopped | Find which problems are real, build what is justified, and hand over a system the authority can govern |
+| Guide | [Week 00 — Self Paced](<Week 00 - Self Paced/README.md>) | [Week 01 — Week 06](<Week 01 - Week 06/README.md>) |
 
-| Part | Question it answers |
+## Week 00, module by module
+
+The working guide, including how to run the checkers, is [Week 00 — Self Paced](<Week 00 - Self Paced/README.md>). Run those commands from the `Week 00 - Self Paced` folder.
+
+| Module | You leave with |
 |---|---|
-| Case | Who the client is, what they asked for, and what the team is allowed to do |
-| Problem simulation | What is true in the world, what the team can see, and how work is graded |
-| Reference system | One architecture that can carry every topic, held back so teams can design their own |
-| Course design | What each lesson, role, and grade uses from that world |
+| [01 — Problem discovery](<Week 00 - Self Paced/Module 01 - Problem Discovery/README.md>) | An ask log and a problem brief |
+| [02 — Tools the agent can trust](<Week 00 - Self Paced/Module 02 - Tools the agent can trust/README.md>) | Functions that match the discovery counts |
+| [03 — Retrieval](<Week 00 - Self Paced/Module 03 - Retrieval/README.md>) | A cited passage, with the rule in force kept apart from a draft |
+| [04 — The agent](<Week 00 - Self Paced/Module 04 - The agent/README.md>) | A reply that names the tool, the document, and the result |
+| [05 — Evaluation](<Week 00 - Self Paced/Module 05 - Evaluation/README.md>) | A scored set, with each failure named |
+| [06 — Run it in their environment](<Week 00 - Self Paced/Module 06 - Run it in their environment/README.md>) | A start command, an access log, and a result file |
+| [07 — The handoff](<Week 00 - Self Paced/Module 07 - The handoff/README.md>) | Two pages, a runbook, and a pilot that stays stopped |
+| [08 — Capstone](<Week 00 - Self Paced/Module 08 - Capstone/README.md>) | A refusal, or a later slice, for a new ask |
 
-The reference system is facilitator material. Teams publish their own architecture. Checks grade outcomes through a fixed assistant contract, so a different stack can pass.
+## Weeks 1 to 6
 
-## What is already fixed
+The working guide is [Week 01 — Week 06](<Week 01 - Week 06/README.md>). Generate the data once before Week 1. The commands are in that guide. Participants then work from [the data guide](<Week 01 - Week 06/data/README.md>).
 
-- The client is the Al-Waha Health Cluster, and the service is patient access: referrals, appointments, reminders, and the contact center.
-- The assistant handles operations. A clinician assigns every clinical urgency. The assistant routes emergency wording to a human.
-- The cluster runs hospital data centers, a private cloud on two sites, and one external model for public content.
-- The engagement inside the case opens on 10 January 2027, a few weeks before Ramadan.
-- Teams of five rotate the Real Client Project roles. Each team has its own world. Each participant has a small personal world for individual labs.
+Facilitators and maintainers use [problem_simulation](<Week 01 - Week 06/problem_simulation/README.md>). [PLAN.md](<Week 01 - Week 06/problem_simulation/PLAN.md>) is the design, including the hidden model and the answer key. Leave it closed during the engagement.
 
-Stable names (facilities, personas, systems, releases, checks) are defined in the design notes. Later lessons should cite those names, and should cite counts only as something the team measured.
+| Week | What arrives | You leave with |
+|---|---|---|
+| [01 — Problem discovery](<Week 01 - Week 06/Week 01 - Problem Discovery/README.md>) | The base handover | A brief that says which problems are real, and how big they are |
+| [02 — Enterprise data](<Week 01 - Week 06/Week 02 - Enterprise Data/README.md>) | A new registry schema | One record per person, and contracts that fail when the feed changes |
+| [03 — Retrieval and ML evidence](<Week 01 - Week 06/Week 03 - Retrieval and ML Evidence/README.md>) | A data-protection restriction | A cited rule, and a vendor number the memo still allows |
+| [04 — Graph retrieval and integration](<Week 01 - Week 06/Week 04 - Graph Retrieval and Integration/README.md>) | A letter-bureau incident | Who was not reached, and an answer that needed more than one record |
+| [05 — The agent and the re-plan](<Week 01 - Week 06/Week 05 - The Agent and the Re-plan/README.md>) | A new scope, and a press query | A refusal with a plan, and an agent that stops when a rule forbids the action |
+| [06 — Architecture, governance, and handoff](<Week 01 - Week 06/Week 06 - Architecture, Governance, and Handoff/README.md>) | A named safety owner, with conditions | A pack the authority can govern, and a pilot that stays stopped |
 
-## What this folder contains
+## Where the files are
 
-Twenty lessons are in place. They open [Module 1 Lesson 1](<Module 01/Lesson 01/Student_Copy/home.md>) through [Module 4 Lesson 5](<Module 04/Lesson 05/Student_Copy/home.md>). The practice packs are under `data/rel-m01-l01` through `data/rel-m04-l05`.
+| Path | What it is |
+|---|---|
+| `README.md`, `FDE.md`, `target_audience.md`, `health_language.md` | Shared. Both tracks use them. |
+| `Week 00 - Self Paced/` | The eight modules, their reference code, the small extract in `data/`, and that world's generator in `problem_simulation/` |
+| `Week 01 - Week 06/` | The six week folders, the deep extract in `data/`, and the generator, checks, and mock APIs in `problem_simulation/` |
 
-The world behind those lessons is built from `problem_simulation`:
+The two `data/` folders are different worlds. A count, a date, or a site from one does not belong in the other.
 
-```text
-python -m alwaha.worldbuild --profile practice
-python -m alwaha.serve --profile small --port 8080
-python -m reference.server --port 8081
-python -m alwaha.audit --profile practice --score
-```
+| Extract | Guide | How it gets here |
+|---|---|---|
+| Week 00 | [data/README.md](<Week 00 - Self Paced/data/README.md>) | Already in the repository |
+| Weeks 1 to 6 | [data/README.md](<Week 01 - Week 06/data/README.md>) | Generated once after cloning. Only the guide is in git. |
 
-`worldbuild` writes the population, the hospital exports, and the corpus under `problem_simulation/build/<profile>/world`. That folder stays closed. `assessment` is never written under `data/`. The laptop stack is [problem_simulation/host/compose.yaml](problem_simulation/host/compose.yaml). A person who has not seen the generator still has to walk one lesson; the steps are in [problem_simulation/audit/tester.md](problem_simulation/audit/tester.md).
+## What stays closed
 
-The Real Client Project, after these four modules, is a real client. This case supplies the rehearsal only. The optional admissions prep course is out of scope; the `small` world profile is reserved for it.
+`data/truth` and `data/eval`, in either track, are the hidden copy and the answer key. The client did not hand them to you.
+
+In Weeks 1 to 6, also leave each week's `reference_*` folder closed, and leave a later week's drop closed until that week starts.
+
+## Commands
+
+Run a track's commands from that track's folder.
+
+Week 00 checkers run from `Week 00 - Self Paced`. The list is at the end of [that guide](<Week 00 - Self Paced/README.md>).
+
+Weeks 1 to 6 generate their data from `Week 01 - Week 06/problem_simulation`, then run each week's checker from `Week 01 - Week 06`. The commands are in [that guide](<Week 01 - Week 06/README.md>).

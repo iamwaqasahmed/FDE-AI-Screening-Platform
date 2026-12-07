@@ -1,5 +1,0 @@
-# Usability
-
-| script | finished | clause |
-| --- | --- | --- |
-| | | |

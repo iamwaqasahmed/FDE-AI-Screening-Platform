@@ -1,5 +1,0 @@
-# Zone crossing
-
-| Piece | Zone |
-| --- | --- |
-| | |

@@ -1,4 +1,0 @@
-# Residency
-
-| field | zone |
-| --- | --- |

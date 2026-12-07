@@ -1,3 +1,0 @@
-Do we have an API strategy?
-Is HR leave entered after the session is published?
-Is the warehouse feed the bi mart?
